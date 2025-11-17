@@ -1,0 +1,162 @@
+{
+	"artifacts" : 
+	[
+		{
+			"path" : "llm"
+		}
+	],
+	"backtrace" : 1,
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"add_executable",
+			"install",
+			"add_link_options",
+			"target_link_libraries",
+			"include_directories"
+		],
+		"files" : 
+		[
+			"CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 60,
+				"parent" : 0
+			},
+			{
+				"command" : 1,
+				"file" : 0,
+				"line" : 105,
+				"parent" : 0
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 10,
+				"parent" : 0
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 61,
+				"parent" : 0
+			},
+			{
+				"command" : 4,
+				"file" : 0,
+				"line" : 46,
+				"parent" : 0
+			}
+		]
+	},
+	"compileGroups" : 
+	[
+		{
+			"compileCommandFragments" : 
+			[
+				{
+					"fragment" : " -std=c++11 -Wl,--allow-shlib-undefined -g -fdiagnostics-color=always"
+				}
+			],
+			"includes" : 
+			[
+				{
+					"backtrace" : 5,
+					"path" : "/home/radxa/Desktop/Shaun_Howard/rknn-llm-main-1.2.1/examples/Qwen2-VL_Demo/deploy/src"
+				},
+				{
+					"backtrace" : 5,
+					"path" : "/home/radxa/Desktop/Shaun_Howard/rknn-llm-main-1.2.1/examples/Qwen2-VL_Demo/deploy/3rdparty/librknnrt/Linux/librknn_api/include"
+				},
+				{
+					"backtrace" : 5,
+					"path" : "/home/radxa/Desktop/Shaun_Howard/rknn-llm-main-1.2.1/examples/Qwen2-VL_Demo/deploy/../../../rkllm-runtime/Linux/librkllm_api/include"
+				}
+			],
+			"language" : "CXX",
+			"sourceIndexes" : 
+			[
+				0
+			]
+		}
+	],
+	"id" : "llm::@6890427a1f51a3e7e1df",
+	"install" : 
+	{
+		"destinations" : 
+		[
+			{
+				"backtrace" : 2,
+				"path" : "."
+			}
+		],
+		"prefix" : 
+		{
+			"path" : "/home/radxa/Desktop/Shaun_Howard/rknn-llm-main-1.2.1/examples/Qwen2-VL_Demo/deploy/install/demo_Linux_aarch64"
+		}
+	},
+	"link" : 
+	{
+		"commandFragments" : 
+		[
+			{
+				"fragment" : "-std=c++11 -Wl,--allow-shlib-undefined -g",
+				"role" : "flags"
+			},
+			{
+				"fragment" : "",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 3,
+				"fragment" : "-Wl,-Bsymbolic",
+				"role" : "flags"
+			},
+			{
+				"fragment" : "-Wl,-rpath,/home/radxa/Desktop/Shaun_Howard/rknn-llm-main-1.2.1/examples/Qwen2-VL_Demo/deploy/../../../rkllm-runtime/Linux/librkllm_api/aarch64:",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 4,
+				"fragment" : "/home/radxa/Desktop/Shaun_Howard/rknn-llm-main-1.2.1/examples/Qwen2-VL_Demo/deploy/../../../rkllm-runtime/Linux/librkllm_api/aarch64/librkllmrt.so",
+				"role" : "libraries"
+			}
+		],
+		"language" : "CXX"
+	},
+	"name" : "llm",
+	"nameOnDisk" : "llm",
+	"paths" : 
+	{
+		"build" : ".",
+		"source" : "."
+	},
+	"sourceGroups" : 
+	[
+		{
+			"name" : "Source Files",
+			"sourceIndexes" : 
+			[
+				0
+			]
+		}
+	],
+	"sources" : 
+	[
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "src/llm.cpp",
+			"sourceGroupIndex" : 0
+		}
+	],
+	"type" : "EXECUTABLE"
+}

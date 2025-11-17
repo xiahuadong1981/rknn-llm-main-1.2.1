@@ -1,0 +1,11 @@
+/home/radxa/Desktop/Shaun_Howard/rknn-llm-main-1.2.1/examples/Qwen2-VL_Demo/deploy/cmake-build-debug-remote-host/CMakeFiles/imgenc.dir
+/home/radxa/Desktop/Shaun_Howard/rknn-llm-main-1.2.1/examples/Qwen2-VL_Demo/deploy/cmake-build-debug-remote-host/CMakeFiles/llm.dir
+/home/radxa/Desktop/Shaun_Howard/rknn-llm-main-1.2.1/examples/Qwen2-VL_Demo/deploy/cmake-build-debug-remote-host/CMakeFiles/demo.dir
+/home/radxa/Desktop/Shaun_Howard/rknn-llm-main-1.2.1/examples/Qwen2-VL_Demo/deploy/cmake-build-debug-remote-host/CMakeFiles/rk_llm_server.dir
+/home/radxa/Desktop/Shaun_Howard/rknn-llm-main-1.2.1/examples/Qwen2-VL_Demo/deploy/cmake-build-debug-remote-host/CMakeFiles/rkvlm.dir
+/home/radxa/Desktop/Shaun_Howard/rknn-llm-main-1.2.1/examples/Qwen2-VL_Demo/deploy/cmake-build-debug-remote-host/CMakeFiles/edit_cache.dir
+/home/radxa/Desktop/Shaun_Howard/rknn-llm-main-1.2.1/examples/Qwen2-VL_Demo/deploy/cmake-build-debug-remote-host/CMakeFiles/rebuild_cache.dir
+/home/radxa/Desktop/Shaun_Howard/rknn-llm-main-1.2.1/examples/Qwen2-VL_Demo/deploy/cmake-build-debug-remote-host/CMakeFiles/list_install_components.dir
+/home/radxa/Desktop/Shaun_Howard/rknn-llm-main-1.2.1/examples/Qwen2-VL_Demo/deploy/cmake-build-debug-remote-host/CMakeFiles/install.dir
+/home/radxa/Desktop/Shaun_Howard/rknn-llm-main-1.2.1/examples/Qwen2-VL_Demo/deploy/cmake-build-debug-remote-host/CMakeFiles/install/local.dir
+/home/radxa/Desktop/Shaun_Howard/rknn-llm-main-1.2.1/examples/Qwen2-VL_Demo/deploy/cmake-build-debug-remote-host/CMakeFiles/install/strip.dir

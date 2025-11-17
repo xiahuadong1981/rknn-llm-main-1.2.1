@@ -1,0 +1,272 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CodeBlocks_project_file>
+	<FileVersion major="1" minor="6"/>
+	<Project>
+		<Option title="demo"/>
+		<Option makefile_is_custom="1"/>
+		<Option compiler="gcc"/>
+		<Option virtualFolders="CMake Files\;CMake Files\3rdparty\;CMake Files\3rdparty\opencv-linux-aarch64\;CMake Files\3rdparty\opencv-linux-aarch64\share\;CMake Files\3rdparty\opencv-linux-aarch64\share\OpenCV\;"/>
+		<Build>
+			<Target title="all">
+				<Option working_dir="/tmp/tmp.uN1EVjEoBY/cmake-build-debug-remote-host"/>
+				<Option type="4"/>
+				<MakeCommands>
+					<Build command="/usr/bin/make -j8 -f &quot;/tmp/tmp.uN1EVjEoBY/cmake-build-debug-remote-host/Makefile&quot;  VERBOSE=1 all"/>
+					<CompileFile command="/usr/bin/make -j8 -f &quot;/tmp/tmp.uN1EVjEoBY/cmake-build-debug-remote-host/Makefile&quot;  VERBOSE=1 &quot;$file&quot;"/>
+					<Clean command="/usr/bin/make -j8 -f &quot;/tmp/tmp.uN1EVjEoBY/cmake-build-debug-remote-host/Makefile&quot;  VERBOSE=1 clean"/>
+					<DistClean command="/usr/bin/make -j8 -f &quot;/tmp/tmp.uN1EVjEoBY/cmake-build-debug-remote-host/Makefile&quot;  VERBOSE=1 clean"/>
+				</MakeCommands>
+			</Target>
+			<Target title="imgenc">
+				<Option output="/tmp/tmp.uN1EVjEoBY/cmake-build-debug-remote-host/imgenc" prefix_auto="0" extension_auto="0"/>
+				<Option working_dir="/tmp/tmp.uN1EVjEoBY/cmake-build-debug-remote-host"/>
+				<Option object_output="./"/>
+				<Option type="1"/>
+				<Option compiler="gcc"/>
+				<Compiler>
+					<Add directory="/tmp/tmp.uN1EVjEoBY/src/image_enc.h"/>
+					<Add directory="/tmp/tmp.uN1EVjEoBY/3rdparty/librknnrt/Linux/librknn_api/include"/>
+					<Add directory="/tmp/tmp.uN1EVjEoBY/../../../rkllm-runtime/Linux/librkllm_api/include"/>
+					<Add directory="/tmp/tmp.uN1EVjEoBY/3rdparty/opencv-linux-aarch64/include"/>
+					<Add directory="/tmp/tmp.uN1EVjEoBY/3rdparty/opencv-linux-aarch64/include/opencv"/>
+					<Add directory="/usr/include/c++/12"/>
+					<Add directory="/usr/include/aarch64-linux-gnu/c++/12"/>
+					<Add directory="/usr/include/c++/12/backward"/>
+					<Add directory="/usr/lib/gcc/aarch64-linux-gnu/12/include"/>
+					<Add directory="/usr/local/include"/>
+					<Add directory="/usr/include/aarch64-linux-gnu"/>
+					<Add directory="/usr/include"/>
+				</Compiler>
+				<MakeCommands>
+					<Build command="/usr/bin/make -j8 -f &quot;/tmp/tmp.uN1EVjEoBY/cmake-build-debug-remote-host/Makefile&quot;  VERBOSE=1 imgenc"/>
+					<CompileFile command="/usr/bin/make -j8 -f &quot;/tmp/tmp.uN1EVjEoBY/cmake-build-debug-remote-host/Makefile&quot;  VERBOSE=1 &quot;$file&quot;"/>
+					<Clean command="/usr/bin/make -j8 -f &quot;/tmp/tmp.uN1EVjEoBY/cmake-build-debug-remote-host/Makefile&quot;  VERBOSE=1 clean"/>
+					<DistClean command="/usr/bin/make -j8 -f &quot;/tmp/tmp.uN1EVjEoBY/cmake-build-debug-remote-host/Makefile&quot;  VERBOSE=1 clean"/>
+				</MakeCommands>
+			</Target>
+			<Target title="imgenc/fast">
+				<Option output="/tmp/tmp.uN1EVjEoBY/cmake-build-debug-remote-host/imgenc" prefix_auto="0" extension_auto="0"/>
+				<Option working_dir="/tmp/tmp.uN1EVjEoBY/cmake-build-debug-remote-host"/>
+				<Option object_output="./"/>
+				<Option type="1"/>
+				<Option compiler="gcc"/>
+				<Compiler>
+					<Add directory="/tmp/tmp.uN1EVjEoBY/src/image_enc.h"/>
+					<Add directory="/tmp/tmp.uN1EVjEoBY/3rdparty/librknnrt/Linux/librknn_api/include"/>
+					<Add directory="/tmp/tmp.uN1EVjEoBY/../../../rkllm-runtime/Linux/librkllm_api/include"/>
+					<Add directory="/tmp/tmp.uN1EVjEoBY/3rdparty/opencv-linux-aarch64/include"/>
+					<Add directory="/tmp/tmp.uN1EVjEoBY/3rdparty/opencv-linux-aarch64/include/opencv"/>
+					<Add directory="/usr/include/c++/12"/>
+					<Add directory="/usr/include/aarch64-linux-gnu/c++/12"/>
+					<Add directory="/usr/include/c++/12/backward"/>
+					<Add directory="/usr/lib/gcc/aarch64-linux-gnu/12/include"/>
+					<Add directory="/usr/local/include"/>
+					<Add directory="/usr/include/aarch64-linux-gnu"/>
+					<Add directory="/usr/include"/>
+				</Compiler>
+				<MakeCommands>
+					<Build command="/usr/bin/make -j8 -f &quot;/tmp/tmp.uN1EVjEoBY/cmake-build-debug-remote-host/Makefile&quot;  VERBOSE=1 imgenc/fast"/>
+					<CompileFile command="/usr/bin/make -j8 -f &quot;/tmp/tmp.uN1EVjEoBY/cmake-build-debug-remote-host/Makefile&quot;  VERBOSE=1 &quot;$file&quot;"/>
+					<Clean command="/usr/bin/make -j8 -f &quot;/tmp/tmp.uN1EVjEoBY/cmake-build-debug-remote-host/Makefile&quot;  VERBOSE=1 clean"/>
+					<DistClean command="/usr/bin/make -j8 -f &quot;/tmp/tmp.uN1EVjEoBY/cmake-build-debug-remote-host/Makefile&quot;  VERBOSE=1 clean"/>
+				</MakeCommands>
+			</Target>
+			<Target title="llm">
+				<Option output="/tmp/tmp.uN1EVjEoBY/cmake-build-debug-remote-host/llm" prefix_auto="0" extension_auto="0"/>
+				<Option working_dir="/tmp/tmp.uN1EVjEoBY/cmake-build-debug-remote-host"/>
+				<Option object_output="./"/>
+				<Option type="1"/>
+				<Option compiler="gcc"/>
+				<Compiler>
+					<Add directory="/tmp/tmp.uN1EVjEoBY/src/image_enc.h"/>
+					<Add directory="/tmp/tmp.uN1EVjEoBY/3rdparty/librknnrt/Linux/librknn_api/include"/>
+					<Add directory="/tmp/tmp.uN1EVjEoBY/../../../rkllm-runtime/Linux/librkllm_api/include"/>
+					<Add directory="/usr/include/c++/12"/>
+					<Add directory="/usr/include/aarch64-linux-gnu/c++/12"/>
+					<Add directory="/usr/include/c++/12/backward"/>
+					<Add directory="/usr/lib/gcc/aarch64-linux-gnu/12/include"/>
+					<Add directory="/usr/local/include"/>
+					<Add directory="/usr/include/aarch64-linux-gnu"/>
+					<Add directory="/usr/include"/>
+				</Compiler>
+				<MakeCommands>
+					<Build command="/usr/bin/make -j8 -f &quot;/tmp/tmp.uN1EVjEoBY/cmake-build-debug-remote-host/Makefile&quot;  VERBOSE=1 llm"/>
+					<CompileFile command="/usr/bin/make -j8 -f &quot;/tmp/tmp.uN1EVjEoBY/cmake-build-debug-remote-host/Makefile&quot;  VERBOSE=1 &quot;$file&quot;"/>
+					<Clean command="/usr/bin/make -j8 -f &quot;/tmp/tmp.uN1EVjEoBY/cmake-build-debug-remote-host/Makefile&quot;  VERBOSE=1 clean"/>
+					<DistClean command="/usr/bin/make -j8 -f &quot;/tmp/tmp.uN1EVjEoBY/cmake-build-debug-remote-host/Makefile&quot;  VERBOSE=1 clean"/>
+				</MakeCommands>
+			</Target>
+			<Target title="llm/fast">
+				<Option output="/tmp/tmp.uN1EVjEoBY/cmake-build-debug-remote-host/llm" prefix_auto="0" extension_auto="0"/>
+				<Option working_dir="/tmp/tmp.uN1EVjEoBY/cmake-build-debug-remote-host"/>
+				<Option object_output="./"/>
+				<Option type="1"/>
+				<Option compiler="gcc"/>
+				<Compiler>
+					<Add directory="/tmp/tmp.uN1EVjEoBY/src/image_enc.h"/>
+					<Add directory="/tmp/tmp.uN1EVjEoBY/3rdparty/librknnrt/Linux/librknn_api/include"/>
+					<Add directory="/tmp/tmp.uN1EVjEoBY/../../../rkllm-runtime/Linux/librkllm_api/include"/>
+					<Add directory="/usr/include/c++/12"/>
+					<Add directory="/usr/include/aarch64-linux-gnu/c++/12"/>
+					<Add directory="/usr/include/c++/12/backward"/>
+					<Add directory="/usr/lib/gcc/aarch64-linux-gnu/12/include"/>
+					<Add directory="/usr/local/include"/>
+					<Add directory="/usr/include/aarch64-linux-gnu"/>
+					<Add directory="/usr/include"/>
+				</Compiler>
+				<MakeCommands>
+					<Build command="/usr/bin/make -j8 -f &quot;/tmp/tmp.uN1EVjEoBY/cmake-build-debug-remote-host/Makefile&quot;  VERBOSE=1 llm/fast"/>
+					<CompileFile command="/usr/bin/make -j8 -f &quot;/tmp/tmp.uN1EVjEoBY/cmake-build-debug-remote-host/Makefile&quot;  VERBOSE=1 &quot;$file&quot;"/>
+					<Clean command="/usr/bin/make -j8 -f &quot;/tmp/tmp.uN1EVjEoBY/cmake-build-debug-remote-host/Makefile&quot;  VERBOSE=1 clean"/>
+					<DistClean command="/usr/bin/make -j8 -f &quot;/tmp/tmp.uN1EVjEoBY/cmake-build-debug-remote-host/Makefile&quot;  VERBOSE=1 clean"/>
+				</MakeCommands>
+			</Target>
+			<Target title="demo">
+				<Option output="/tmp/tmp.uN1EVjEoBY/cmake-build-debug-remote-host/demo" prefix_auto="0" extension_auto="0"/>
+				<Option working_dir="/tmp/tmp.uN1EVjEoBY/cmake-build-debug-remote-host"/>
+				<Option object_output="./"/>
+				<Option type="1"/>
+				<Option compiler="gcc"/>
+				<Compiler>
+					<Add directory="/tmp/tmp.uN1EVjEoBY/src/image_enc.h"/>
+					<Add directory="/tmp/tmp.uN1EVjEoBY/3rdparty/librknnrt/Linux/librknn_api/include"/>
+					<Add directory="/tmp/tmp.uN1EVjEoBY/../../../rkllm-runtime/Linux/librkllm_api/include"/>
+					<Add directory="/tmp/tmp.uN1EVjEoBY/3rdparty/opencv-linux-aarch64/include"/>
+					<Add directory="/tmp/tmp.uN1EVjEoBY/3rdparty/opencv-linux-aarch64/include/opencv"/>
+					<Add directory="/usr/include/c++/12"/>
+					<Add directory="/usr/include/aarch64-linux-gnu/c++/12"/>
+					<Add directory="/usr/include/c++/12/backward"/>
+					<Add directory="/usr/lib/gcc/aarch64-linux-gnu/12/include"/>
+					<Add directory="/usr/local/include"/>
+					<Add directory="/usr/include/aarch64-linux-gnu"/>
+					<Add directory="/usr/include"/>
+				</Compiler>
+				<MakeCommands>
+					<Build command="/usr/bin/make -j8 -f &quot;/tmp/tmp.uN1EVjEoBY/cmake-build-debug-remote-host/Makefile&quot;  VERBOSE=1 demo"/>
+					<CompileFile command="/usr/bin/make -j8 -f &quot;/tmp/tmp.uN1EVjEoBY/cmake-build-debug-remote-host/Makefile&quot;  VERBOSE=1 &quot;$file&quot;"/>
+					<Clean command="/usr/bin/make -j8 -f &quot;/tmp/tmp.uN1EVjEoBY/cmake-build-debug-remote-host/Makefile&quot;  VERBOSE=1 clean"/>
+					<DistClean command="/usr/bin/make -j8 -f &quot;/tmp/tmp.uN1EVjEoBY/cmake-build-debug-remote-host/Makefile&quot;  VERBOSE=1 clean"/>
+				</MakeCommands>
+			</Target>
+			<Target title="demo/fast">
+				<Option output="/tmp/tmp.uN1EVjEoBY/cmake-build-debug-remote-host/demo" prefix_auto="0" extension_auto="0"/>
+				<Option working_dir="/tmp/tmp.uN1EVjEoBY/cmake-build-debug-remote-host"/>
+				<Option object_output="./"/>
+				<Option type="1"/>
+				<Option compiler="gcc"/>
+				<Compiler>
+					<Add directory="/tmp/tmp.uN1EVjEoBY/src/image_enc.h"/>
+					<Add directory="/tmp/tmp.uN1EVjEoBY/3rdparty/librknnrt/Linux/librknn_api/include"/>
+					<Add directory="/tmp/tmp.uN1EVjEoBY/../../../rkllm-runtime/Linux/librkllm_api/include"/>
+					<Add directory="/tmp/tmp.uN1EVjEoBY/3rdparty/opencv-linux-aarch64/include"/>
+					<Add directory="/tmp/tmp.uN1EVjEoBY/3rdparty/opencv-linux-aarch64/include/opencv"/>
+					<Add directory="/usr/include/c++/12"/>
+					<Add directory="/usr/include/aarch64-linux-gnu/c++/12"/>
+					<Add directory="/usr/include/c++/12/backward"/>
+					<Add directory="/usr/lib/gcc/aarch64-linux-gnu/12/include"/>
+					<Add directory="/usr/local/include"/>
+					<Add directory="/usr/include/aarch64-linux-gnu"/>
+					<Add directory="/usr/include"/>
+				</Compiler>
+				<MakeCommands>
+					<Build command="/usr/bin/make -j8 -f &quot;/tmp/tmp.uN1EVjEoBY/cmake-build-debug-remote-host/Makefile&quot;  VERBOSE=1 demo/fast"/>
+					<CompileFile command="/usr/bin/make -j8 -f &quot;/tmp/tmp.uN1EVjEoBY/cmake-build-debug-remote-host/Makefile&quot;  VERBOSE=1 &quot;$file&quot;"/>
+					<Clean command="/usr/bin/make -j8 -f &quot;/tmp/tmp.uN1EVjEoBY/cmake-build-debug-remote-host/Makefile&quot;  VERBOSE=1 clean"/>
+					<DistClean command="/usr/bin/make -j8 -f &quot;/tmp/tmp.uN1EVjEoBY/cmake-build-debug-remote-host/Makefile&quot;  VERBOSE=1 clean"/>
+				</MakeCommands>
+			</Target>
+			<Target title="edit_cache">
+				<Option working_dir="/tmp/tmp.uN1EVjEoBY/cmake-build-debug-remote-host"/>
+				<Option type="4"/>
+				<MakeCommands>
+					<Build command="/usr/bin/make -j8 -f &quot;/tmp/tmp.uN1EVjEoBY/cmake-build-debug-remote-host/Makefile&quot;  VERBOSE=1 edit_cache"/>
+					<CompileFile command="/usr/bin/make -j8 -f &quot;/tmp/tmp.uN1EVjEoBY/cmake-build-debug-remote-host/Makefile&quot;  VERBOSE=1 &quot;$file&quot;"/>
+					<Clean command="/usr/bin/make -j8 -f &quot;/tmp/tmp.uN1EVjEoBY/cmake-build-debug-remote-host/Makefile&quot;  VERBOSE=1 clean"/>
+					<DistClean command="/usr/bin/make -j8 -f &quot;/tmp/tmp.uN1EVjEoBY/cmake-build-debug-remote-host/Makefile&quot;  VERBOSE=1 clean"/>
+				</MakeCommands>
+			</Target>
+			<Target title="rebuild_cache">
+				<Option working_dir="/tmp/tmp.uN1EVjEoBY/cmake-build-debug-remote-host"/>
+				<Option type="4"/>
+				<MakeCommands>
+					<Build command="/usr/bin/make -j8 -f &quot;/tmp/tmp.uN1EVjEoBY/cmake-build-debug-remote-host/Makefile&quot;  VERBOSE=1 rebuild_cache"/>
+					<CompileFile command="/usr/bin/make -j8 -f &quot;/tmp/tmp.uN1EVjEoBY/cmake-build-debug-remote-host/Makefile&quot;  VERBOSE=1 &quot;$file&quot;"/>
+					<Clean command="/usr/bin/make -j8 -f &quot;/tmp/tmp.uN1EVjEoBY/cmake-build-debug-remote-host/Makefile&quot;  VERBOSE=1 clean"/>
+					<DistClean command="/usr/bin/make -j8 -f &quot;/tmp/tmp.uN1EVjEoBY/cmake-build-debug-remote-host/Makefile&quot;  VERBOSE=1 clean"/>
+				</MakeCommands>
+			</Target>
+			<Target title="list_install_components">
+				<Option working_dir="/tmp/tmp.uN1EVjEoBY/cmake-build-debug-remote-host"/>
+				<Option type="4"/>
+				<MakeCommands>
+					<Build command="/usr/bin/make -j8 -f &quot;/tmp/tmp.uN1EVjEoBY/cmake-build-debug-remote-host/Makefile&quot;  VERBOSE=1 list_install_components"/>
+					<CompileFile command="/usr/bin/make -j8 -f &quot;/tmp/tmp.uN1EVjEoBY/cmake-build-debug-remote-host/Makefile&quot;  VERBOSE=1 &quot;$file&quot;"/>
+					<Clean command="/usr/bin/make -j8 -f &quot;/tmp/tmp.uN1EVjEoBY/cmake-build-debug-remote-host/Makefile&quot;  VERBOSE=1 clean"/>
+					<DistClean command="/usr/bin/make -j8 -f &quot;/tmp/tmp.uN1EVjEoBY/cmake-build-debug-remote-host/Makefile&quot;  VERBOSE=1 clean"/>
+				</MakeCommands>
+			</Target>
+			<Target title="install">
+				<Option working_dir="/tmp/tmp.uN1EVjEoBY/cmake-build-debug-remote-host"/>
+				<Option type="4"/>
+				<MakeCommands>
+					<Build command="/usr/bin/make -j8 -f &quot;/tmp/tmp.uN1EVjEoBY/cmake-build-debug-remote-host/Makefile&quot;  VERBOSE=1 install"/>
+					<CompileFile command="/usr/bin/make -j8 -f &quot;/tmp/tmp.uN1EVjEoBY/cmake-build-debug-remote-host/Makefile&quot;  VERBOSE=1 &quot;$file&quot;"/>
+					<Clean command="/usr/bin/make -j8 -f &quot;/tmp/tmp.uN1EVjEoBY/cmake-build-debug-remote-host/Makefile&quot;  VERBOSE=1 clean"/>
+					<DistClean command="/usr/bin/make -j8 -f &quot;/tmp/tmp.uN1EVjEoBY/cmake-build-debug-remote-host/Makefile&quot;  VERBOSE=1 clean"/>
+				</MakeCommands>
+			</Target>
+			<Target title="install/local">
+				<Option working_dir="/tmp/tmp.uN1EVjEoBY/cmake-build-debug-remote-host"/>
+				<Option type="4"/>
+				<MakeCommands>
+					<Build command="/usr/bin/make -j8 -f &quot;/tmp/tmp.uN1EVjEoBY/cmake-build-debug-remote-host/Makefile&quot;  VERBOSE=1 install/local"/>
+					<CompileFile command="/usr/bin/make -j8 -f &quot;/tmp/tmp.uN1EVjEoBY/cmake-build-debug-remote-host/Makefile&quot;  VERBOSE=1 &quot;$file&quot;"/>
+					<Clean command="/usr/bin/make -j8 -f &quot;/tmp/tmp.uN1EVjEoBY/cmake-build-debug-remote-host/Makefile&quot;  VERBOSE=1 clean"/>
+					<DistClean command="/usr/bin/make -j8 -f &quot;/tmp/tmp.uN1EVjEoBY/cmake-build-debug-remote-host/Makefile&quot;  VERBOSE=1 clean"/>
+				</MakeCommands>
+			</Target>
+			<Target title="install/strip">
+				<Option working_dir="/tmp/tmp.uN1EVjEoBY/cmake-build-debug-remote-host"/>
+				<Option type="4"/>
+				<MakeCommands>
+					<Build command="/usr/bin/make -j8 -f &quot;/tmp/tmp.uN1EVjEoBY/cmake-build-debug-remote-host/Makefile&quot;  VERBOSE=1 install/strip"/>
+					<CompileFile command="/usr/bin/make -j8 -f &quot;/tmp/tmp.uN1EVjEoBY/cmake-build-debug-remote-host/Makefile&quot;  VERBOSE=1 &quot;$file&quot;"/>
+					<Clean command="/usr/bin/make -j8 -f &quot;/tmp/tmp.uN1EVjEoBY/cmake-build-debug-remote-host/Makefile&quot;  VERBOSE=1 clean"/>
+					<DistClean command="/usr/bin/make -j8 -f &quot;/tmp/tmp.uN1EVjEoBY/cmake-build-debug-remote-host/Makefile&quot;  VERBOSE=1 clean"/>
+				</MakeCommands>
+			</Target>
+		</Build>
+		<Unit filename="/tmp/tmp.uN1EVjEoBY/src/image_enc.cc">
+			<Option target="imgenc"/>
+			<Option target="demo"/>
+		</Unit>
+		<Unit filename="/tmp/tmp.uN1EVjEoBY/src/image_enc.h">
+			<Option target="imgenc"/>
+			<Option target="demo"/>
+		</Unit>
+		<Unit filename="/tmp/tmp.uN1EVjEoBY/src/img_encoder.cpp">
+			<Option target="imgenc"/>
+		</Unit>
+		<Unit filename="/tmp/tmp.uN1EVjEoBY/src/llm.cpp">
+			<Option target="llm"/>
+		</Unit>
+		<Unit filename="/tmp/tmp.uN1EVjEoBY/src/main.cpp">
+			<Option target="demo"/>
+		</Unit>
+		<Unit filename="/tmp/tmp.uN1EVjEoBY/CMakeLists.txt">
+			<Option virtualFolder="CMake Files\"/>
+		</Unit>
+		<Unit filename="/tmp/tmp.uN1EVjEoBY/3rdparty/opencv-linux-aarch64/share/OpenCV/OpenCVConfig-version.cmake">
+			<Option virtualFolder="CMake Files\3rdparty\opencv-linux-aarch64\share\OpenCV\"/>
+		</Unit>
+		<Unit filename="/tmp/tmp.uN1EVjEoBY/3rdparty/opencv-linux-aarch64/share/OpenCV/OpenCVConfig.cmake">
+			<Option virtualFolder="CMake Files\3rdparty\opencv-linux-aarch64\share\OpenCV\"/>
+		</Unit>
+		<Unit filename="/tmp/tmp.uN1EVjEoBY/3rdparty/opencv-linux-aarch64/share/OpenCV/OpenCVModules-release.cmake">
+			<Option virtualFolder="CMake Files\3rdparty\opencv-linux-aarch64\share\OpenCV\"/>
+		</Unit>
+		<Unit filename="/tmp/tmp.uN1EVjEoBY/3rdparty/opencv-linux-aarch64/share/OpenCV/OpenCVModules.cmake">
+			<Option virtualFolder="CMake Files\3rdparty\opencv-linux-aarch64\share\OpenCV\"/>
+		</Unit>
+	</Project>
+</CodeBlocks_project_file>

@@ -1,0 +1,15 @@
+{
+  global:
+  rkvlm_init;
+  rkvlm_reset;
+  rkvlm_release;
+  rkvlm_ask;
+  rkvlm_ask_image;
+  rkvlm_describe;
+  rkvlm_free;
+  rkvlm_set_stream_callback;
+  rkvlm_ask_stream;
+  rkvlm_ask_image_stream;
+  local:
+  *;
+};

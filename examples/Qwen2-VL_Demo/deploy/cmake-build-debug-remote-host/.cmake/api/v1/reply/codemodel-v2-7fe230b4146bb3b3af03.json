@@ -1,0 +1,97 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-c4e01859b6e9e8a2a480.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.15.1"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "demo",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "demo::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-demo-Debug-1c03ce19028eab47a019.json",
+					"name" : "demo",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "imgenc::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-imgenc-Debug-c8ad32be5a16432c112e.json",
+					"name" : "imgenc",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "llm::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-llm-Debug-69c77244408fc502acd0.json",
+					"name" : "llm",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rk_llm_server::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rk_llm_server-Debug-abeab575cafa68eccdf7.json",
+					"name" : "rk_llm_server",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rkvlm::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rkvlm-Debug-f10f1ddb3521bc9efdb7.json",
+					"name" : "rkvlm",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/radxa/Desktop/Shaun_Howard/rknn-llm-main-1.2.1/examples/Qwen2-VL_Demo/deploy/cmake-build-debug-remote-host",
+		"source" : "/home/radxa/Desktop/Shaun_Howard/rknn-llm-main-1.2.1/examples/Qwen2-VL_Demo/deploy"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 4
+	}
+}
